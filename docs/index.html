@@ -171,7 +171,7 @@ function bars(){
   const x=L+30*st+1;
   if(G.done){bar(30,G.r[6],'var(--hit)');const yf=y(G.r[2]);s.append(el('line',{x1:x-3,x2:x+bw+3,y1:yf,y2:yf,stroke:'var(--ink)','stroke-width':4}))}
   else s.append(el('text',{x:x+bw/2,y:B-10,'text-anchor':'middle',class:'k',style:'font-size:20px;font-weight:800'},'?'));
-  if(!G.done||W>480)s.append(el('text',{x:L,y:H-6},'30 days earlier'));s.append(el('text',{x:W,y:H-6,'text-anchor':'end',class:'k'},G.done?'Pink: what happened. Black line: the model':fmt(G.r[0],{weekday:'long'})));
+  if(!G.done||W>480)s.append(el('text',{x:L,y:H-6},'30 days earlier'));s.append(el('text',{x:W,y:H-6,'text-anchor':'end',class:'k'},G.done?'Pink: what happened. Short line: the model':fmt(G.r[0],{weekday:'long'})));
 }
 
 function track(){
