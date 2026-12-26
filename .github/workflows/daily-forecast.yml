@@ -1,0 +1,27 @@
+name: Daily forecast
+# Binance publishes yesterday's prices at about 02:00-03:00 UTC. The second run is a
+# retry: it changes nothing if the first one succeeded.
+on:
+  schedule:
+    - cron: "30 4 * * *"
+    - cron: "30 8 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: daily-forecast
+jobs:
+  forecast:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t btc-eth-forecast .
+      - run: docker run --rm --user "$(id -u)" -v "$PWD/forecast/data:/app/forecast/data" btc-eth-forecast run
+      - run: cp forecast/data/site.json docs/site.json
+      - name: Save the forecast
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add forecast/data docs/site.json
+          git diff --cached --quiet || (git commit -m "Update daily forecast" && git push)
+      # Fails the run, so GitHub sends an email, if accuracy drops or prices stop arriving
+      - run: docker run --rm -v "$PWD/forecast/data:/app/forecast/data" btc-eth-forecast check

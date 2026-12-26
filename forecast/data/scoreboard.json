@@ -1,0 +1,38 @@
+{
+  "updated_at_utc": "2026-12-26T20:25:25Z",
+  "alerts": [],
+  "assets": {
+    "BTC": {
+      "storm_level": 0.029056039537517994,
+      "backtest": {
+        "n_days": 359,
+        "r2_forecast": 0.5093826080759226,
+        "error_forecast": 0.3863921489811694,
+        "r2_baseline": 0.2709039377300596,
+        "error_baseline": 0.47103068522851194,
+        "band_coverage": 0.7910863509749304,
+        "storm_days": 72,
+        "storm_brier": 0.12544011142061282
+      },
+      "live": {
+        "n_days": 0
+      }
+    },
+    "ETH": {
+      "storm_level": 0.0386990380915816,
+      "backtest": {
+        "n_days": 359,
+        "r2_forecast": 0.40800159189345886,
+        "error_forecast": 0.41152874734467854,
+        "r2_baseline": 0.19903772027196154,
+        "error_baseline": 0.478680725759827,
+        "band_coverage": 0.7520891364902507,
+        "storm_days": 59,
+        "storm_brier": 0.1344693593314763
+      },
+      "live": {
+        "n_days": 0
+      }
+    }
+  }
+}
