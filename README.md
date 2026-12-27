@@ -28,6 +28,13 @@ It downloads and checks yesterday's prices, writes a forecast that is never chan
 
 The website in `docs/index.html` shows the latest forecast and its track record, with a ten-round game against the model. To view it locally: `python -m http.server -d docs`.
 
+## Report and presentation
+
+- [Presentation](docs/presentation.pdf) (16 slides): the quickest way into the original study.
+- [Final report](docs/final-report.pdf) (74 pages): full methods and results. Section 8 has the main results.
+
+Both are the team's course work, unchanged from December 2026. The daily forecast, the 2026 test and the website came afterwards and are described only in this README and in [forecast/README.md](forecast/README.md).
+
 ## Who did what
 
 This began as a four-person Big Data project at IE University (September to December 2026). The team repository is [mariechikovani/BD-Project](https://github.com/mariechikovani/BD-Project).
