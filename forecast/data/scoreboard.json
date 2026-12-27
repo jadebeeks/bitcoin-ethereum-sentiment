@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-27T09:01:52Z",
+  "updated_at_utc": "2026-12-27T16:16:14Z",
   "alerts": [],
   "assets": {
     "BTC": {
@@ -7,7 +7,7 @@
       "backtest": {
         "n_days": 360,
         "r2_forecast": 0.5066000484763291,
-        "error_forecast": 0.3869970594066248,
+        "error_forecast": 0.38699705940662477,
         "r2_baseline": 0.27107234410575654,
         "error_baseline": 0.47038160295699183,
         "band_coverage": 0.7888888888888889,
