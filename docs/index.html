@@ -206,7 +206,9 @@ $('calm').onclick=()=>guess(false);$('rough').onclick=()=>guess(true);
 $('next').onclick=()=>{if(score.n===10){score={you:0,mod:0,n:0};used.clear()}deal();$('calm').focus({preventScroll:true})};
 for(const a of ['BTC','ETH'])$('b'+a).onclick=()=>{coin=a;record()};
 scene(.1,.1);
-fetch('site.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{D=d;today();
+// GitHub Pages is not rebuilt after the daily run's commit, so the live site reads the newest file from the repository.
+const load=u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()});
+(location.hostname.endsWith('github.io')?load('https://raw.githubusercontent.com/jadebeeks/bitcoin-ethereum-sentiment/main/docs/site.json').catch(()=>load('site.json')):load('site.json')).then(d=>{D=d;today();
   $('rate').textContent=`Across 2026 the model gets ${Math.round(d.assets.BTC.game_hit_rate*100)}% right for Bitcoin and ${Math.round(d.assets.ETH.game_hit_rate*100)}% for Ethereum.`;
   deal();record();week();const ro=new ResizeObserver(()=>{bars();track()});ro.observe($('chart'));ro.observe($('track'));
 }).catch(()=>{$('today').firstElementChild.textContent="The forecast data didn't load. Try refreshing the page."});
