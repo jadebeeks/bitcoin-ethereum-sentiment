@@ -1,10 +1,12 @@
 name: Daily forecast
-# Binance publishes yesterday's prices at about 02:00-03:00 UTC. The second run is a
-# retry: it changes nothing if the first one succeeded.
+# Binance publishes yesterday's prices at about 02:00-03:00 UTC. GitHub can delay or skip
+# scheduled runs, more often on the hour and half hour, so there are two retries before
+# 12:00 UTC, the limit for a live forecast. They never change a written forecast.
 on:
   schedule:
-    - cron: "30 4 * * *"
-    - cron: "30 8 * * *"
+    - cron: "17 4 * * *"
+    - cron: "43 6 * * *"
+    - cron: "17 9 * * *"
   workflow_dispatch:
 permissions:
   contents: write
