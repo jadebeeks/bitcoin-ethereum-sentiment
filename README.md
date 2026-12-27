@@ -33,7 +33,7 @@ The website in `docs/index.html` shows the latest forecast and its track record,
 - [Presentation](docs/presentation.pdf) (16 slides): the quickest way into the original study.
 - [Final report](docs/final-report.pdf) (74 pages): full methods and results. Section 8 has the main results.
 
-Both are the team's course work, unchanged from December 2026. The daily forecast, the 2026 test and the website came afterwards and are described only in this README and in [forecast/README.md](forecast/README.md).
+Both are the team's course work from December 2026. In this copy of the report, Jade corrected one sentence about NVIDIA on page 4 and added section 9.3, a short summary of the daily forecast, the 2026 test and the website, which came afterwards. The presentation covers the original study only.
 
 ## Who did what
 
