@@ -10,6 +10,7 @@ Raw responses and a request log are saved. A rerun skips pages already downloade
 import gzip
 import hashlib
 import json
+import os
 import re
 import sys
 import time
@@ -216,7 +217,8 @@ def collect_cftc():
 
 
 # SEC
-SEC_UA = "BD-Project-university-research/1.0"
+# sec.gov asks automated clients for contact details: set SEC_USER_AGENT before collecting.
+SEC_UA = os.environ.get("SEC_USER_AGENT", "BD-Project-university-research/1.0")
 SEC_SECTIONS = {
     "press-releases": r'href="/newsroom/press-releases/(20\d\d-\d+(?:-[a-z0-9-]+)?)"',
     "speeches-statements": r'href="/newsroom/speeches-statements/([a-z0-9-]+)"',

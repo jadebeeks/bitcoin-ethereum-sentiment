@@ -26,7 +26,7 @@ docker run --rm -v "$PWD/forecast/data:/app/forecast/data" btc-eth-forecast
 
 It downloads and checks yesterday's prices, writes a forecast that is never changed afterwards, scores it once the day is over, and raises an alert if accuracy drops. See [forecast/README.md](forecast/README.md).
 
-The website in `docs/index.html` shows the latest forecast and its track record, with a ten-round game against the model. To view it locally: `python -m http.server -d docs`.
+The [website](https://jadebeeks.github.io/bitcoin-ethereum-sentiment/) shows the latest forecast and its track record, with a ten-round game against the model. To view it locally: `python -m http.server -d docs`.
 
 ## Report and presentation
 
