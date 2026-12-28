@@ -26,7 +26,7 @@ Without Docker: `pip install -r forecast/requirements.txt`, then `python -m fore
 3. Fills in what happened and updates `data/scoreboard.json`. A written forecast is never changed.
 4. Fails with an alert if, over 60 days, the model does worse than the baseline or under 65% of days fall inside the range.
 
-`.github/workflows/daily-forecast.yml` runs this every day at 04:17 UTC, with retries at 06:43 and 09:17.
+`.github/workflows/daily-forecast.yml` runs this every day, with one attempt an hour from 03:23 to 11:23 UTC because GitHub often starts scheduled runs late.
 
 ## Limits
 
