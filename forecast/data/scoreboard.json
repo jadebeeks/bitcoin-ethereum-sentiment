@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T11:23:11Z",
+  "updated_at_utc": "2026-12-29T19:00:12Z",
   "alerts": [],
   "assets": {
     "BTC": {
@@ -16,10 +16,10 @@
       },
       "live": {
         "n_days": 2,
-        "r2_forecast": -66.37158659103015,
-        "error_forecast": 0.3704858070023795,
-        "r2_baseline": -9.122005434098488,
-        "error_baseline": 0.1436039780589067,
+        "r2_forecast": -66.37158659103386,
+        "error_forecast": 0.3704858070023822,
+        "r2_baseline": -9.122005434098924,
+        "error_baseline": 0.1436039780589069,
         "band_coverage": 0.5,
         "storm_days": 0,
         "storm_brier": 0.18250000000000002
