@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-30T10:59:15Z",
+  "updated_at_utc": "2026-12-30T18:36:34Z",
   "alerts": [],
   "assets": {
     "BTC": {
@@ -16,10 +16,10 @@
       },
       "live": {
         "n_days": 3,
-        "r2_forecast": -15.13690348076291,
-        "error_forecast": 0.4051391636619807,
-        "r2_baseline": -2.1487755505112456,
-        "error_baseline": 0.17896371186647034,
+        "r2_forecast": -15.13690348076241,
+        "error_forecast": 0.4051391636619821,
+        "r2_baseline": -2.1487755505111807,
+        "error_baseline": 0.1789637118664719,
         "band_coverage": 0.3333333333333333,
         "storm_days": 0,
         "storm_brier": 0.1625
@@ -39,10 +39,10 @@
       },
       "live": {
         "n_days": 3,
-        "r2_forecast": -1.2156947759293697,
-        "error_forecast": 0.35034854335807153,
-        "r2_baseline": 0.4435409793886823,
-        "error_baseline": 0.17557470315339088,
+        "r2_forecast": -1.2156947759293635,
+        "error_forecast": 0.35034854335807225,
+        "r2_baseline": 0.4435409793886801,
+        "error_baseline": 0.17557470315339188,
         "band_coverage": 0.6666666666666666,
         "storm_days": 0,
         "storm_brier": 0.05446666666666666
