@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-31T11:20:02Z",
+  "updated_at_utc": "2026-12-31T18:55:17Z",
   "alerts": [
     "BTC: worse than the baseline over the last 60 days"
   ],
@@ -18,10 +18,10 @@
       },
       "live": {
         "n_days": 4,
-        "r2_forecast": -1.1776203655763933,
-        "error_forecast": 0.3902459886427431,
-        "r2_baseline": 0.039177992055300814,
-        "error_baseline": 0.2592201955829586,
+        "r2_forecast": -1.1776203655764097,
+        "error_forecast": 0.3902459886427424,
+        "r2_baseline": 0.03917799205529926,
+        "error_baseline": 0.2592201955829574,
         "band_coverage": 0.5,
         "storm_days": 1,
         "storm_brier": 0.273975
@@ -41,10 +41,10 @@
       },
       "live": {
         "n_days": 4,
-        "r2_forecast": -1.1294390675344292,
-        "error_forecast": 0.31589538676353274,
-        "r2_baseline": 0.19863497291129995,
-        "error_baseline": 0.1937875479343619,
+        "r2_forecast": -1.1294390675344297,
+        "error_forecast": 0.3158953867635327,
+        "r2_baseline": 0.1986349729113006,
+        "error_baseline": 0.19378754793436176,
         "band_coverage": 0.75,
         "storm_days": 0,
         "storm_brier": 0.043875
