@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-31T18:55:17Z",
+  "updated_at_utc": "2027-01-01T11:31:14Z",
   "alerts": [
     "BTC: worse than the baseline over the last 60 days"
   ],
@@ -17,14 +17,14 @@
         "storm_brier": 0.12509194444444446
       },
       "live": {
-        "n_days": 4,
-        "r2_forecast": -1.1776203655764097,
-        "error_forecast": 0.3902459886427424,
-        "r2_baseline": 0.03917799205529926,
-        "error_baseline": 0.2592201955829574,
-        "band_coverage": 0.5,
-        "storm_days": 1,
-        "storm_brier": 0.273975
+        "n_days": 5,
+        "r2_forecast": 0.011229896387033644,
+        "error_forecast": 0.37272427015007076,
+        "r2_baseline": 0.5064929540851573,
+        "error_baseline": 0.2633217231868368,
+        "band_coverage": 0.6,
+        "storm_days": 2,
+        "storm_brier": 0.28880000000000006
       }
     },
     "ETH": {
@@ -40,14 +40,14 @@
         "storm_brier": 0.13409833333333332
       },
       "live": {
-        "n_days": 4,
-        "r2_forecast": -1.1294390675344297,
-        "error_forecast": 0.3158953867635327,
-        "r2_baseline": 0.1986349729113006,
-        "error_baseline": 0.19378754793436176,
-        "band_coverage": 0.75,
+        "n_days": 5,
+        "r2_forecast": -0.33249240928047863,
+        "error_forecast": 0.3099423589517854,
+        "r2_baseline": 0.31912453396702545,
+        "error_baseline": 0.22155543337002728,
+        "band_coverage": 0.8,
         "storm_days": 0,
-        "storm_brier": 0.043875
+        "storm_brier": 0.04478
       }
     }
   }
