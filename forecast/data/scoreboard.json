@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T10:39:31Z",
+  "updated_at_utc": "2027-01-02T17:28:44Z",
   "alerts": [
     "BTC: worse than the baseline over the last 60 days"
   ],
@@ -18,10 +18,10 @@
       },
       "live": {
         "n_days": 6,
-        "r2_forecast": 0.1858579857443159,
+        "r2_forecast": 0.18585798574431545,
         "error_forecast": 0.3407918416293606,
-        "r2_baseline": 0.5827514321056665,
-        "error_baseline": 0.24397006008506597,
+        "r2_baseline": 0.5827514321056664,
+        "error_baseline": 0.24397006008506594,
         "band_coverage": 0.6666666666666666,
         "storm_days": 2,
         "storm_brier": 0.2840166666666667
